@@ -10,7 +10,7 @@
 [![Email](https://img.shields.io/badge/Email-rahulrkm0038@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahulrkm0038@gmail.com)
 
 **rahulrkm0038@gmail.com | +61 435 844 977 | Melbourne, Australia**  
-[LinkedIn](https://www.linkedin.com/in/rahul-ranjan-b595891b1) | [GitHub](https://github.com/rahul201722) | [Portfolio](https://rahul201722.github.io) | [ORCID](https://orcid.org/) | [Google Scholar](https://scholar.google.com/)
+[LinkedIn](https://www.linkedin.com/in/rahul-ranjan-b595891b1) | [GitHub](https://github.com/rahul201722) | [Portfolio](https://rahul201722.github.io) | [ORCID](https://orcid.org/0009-0005-2889-2412) | [Google Scholar](https://scholar.google.com.au/citations?view_op=list_works&hl=en&user=19aEdVcAAAAJ)
 
 </div>
 
@@ -77,13 +77,17 @@ Xilinx (now AMD), Hyderabad
 **Evolving Blood Pressure Estimation: From Feature Analysis to Image-Based Deep Learning Models**  
 Roha, V. S., **Ranjan, R.**, & Yuce, M. R. (2025)  
 *Journal of Medical Systems, 49(1), 97*  
-[![DOI](https://img.shields.io/badge/DOI-10.1007%2Fs10916--025--02154--4-blue)](https://doi.org/10.1007/s10916-025-02154-4)
+[![DOI](https://img.shields.io/badge/DOI-10.1007%2Fs10916--025--02228--6-blue)](https://doi.org/10.1007/s10916-025-02228-6)
+[![Springer](https://img.shields.io/badge/Springer-Nature-orange)](https://link.springer.com/article/10.1007/s10916-025-02228-6)
 
 ### 🎤 Conference Proceedings
 
 **VITAL Net: A Hybrid Framework for SpO₂ and HR Estimation Using Smartphone rPPG Video**  
 **Ranjan, R.**, Roha, V. S., & Yuce, M. R. (2026)  
-*Published in: 2026 IEEE Applied Sensing Conference (APSCON)*
+*2026 IEEE Applied Sensing Conference (APSCON), pp. 1–4*
+
+[![DOI](https://img.shields.io/badge/DOI-10.1109%2FAPSCON68325.2026.11497932-blue)](https://doi.org/10.1109/APSCON68325.2026.11497932)
+[![IEEE Xplore](https://img.shields.io/badge/IEEE-Xplore-00629B)](https://ieeexplore.ieee.org/abstract/document/11497932)
 
 ---
 
