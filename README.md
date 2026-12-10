@@ -94,12 +94,11 @@ Roha, V. S., **Ranjan, R.**, & Yuce, M. R. (2025)
 [![IEEE Xplore](https://img.shields.io/badge/IEEE-Xplore-00629B)](https://ieeexplore.ieee.org/abstract/document/11497932)
 
 **A Human-Centric Transfer Learning Framework for Multi-Dataset Contactless Blood Pressure Assessment Using Smartphone Facial Video**
-
 **Ranjan, R.**, Roha, V. S., & Yuce, M. R. (2026)
-
 *2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC), pp. 3582–3589*
 
 [![DOI](https://img.shields.io/badge/DOI-10.1109%2FSMC63593.2026.11788556-blue)](https://doi.org/10.1109/SMC63593.2026.11788556)
+[![IEEE Xplore](https://img.shields.io/badge/IEEE-Xplore-00629B)](https://ieeexplore.ieee.org/abstract/document/11788556))
 
 ---
 
