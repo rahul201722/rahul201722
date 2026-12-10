@@ -50,6 +50,10 @@ Department of Physics, BITS Pilani, India
 
 ## 💼 Additional Experience
 
+### Teaching Assistant | Semester 2, 2026
+Monash University, Melbourne, Australia
+- Teaching Assistant for ECE3121 — Engineering Electromagnetics.
+
 ### Information Technology Officer | Jun 2022–Feb 2023
 Aglow Engineers, Kolkata  
 - Architected the company’s first centralized SQL-based data infrastructure by migrating manual-entry systems into a queryable operational database.
