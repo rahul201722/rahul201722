@@ -136,14 +136,6 @@ Supervisor: Prof. P. K. Thiruvikraman
 
 ---
 
-## 🌱 Currently Learning
-
-- 🔄 MLOps and reproducible research workflows
-- 🎯 Motion-aware modeling and sensor fusion for biosignals
-- 🏗️ Scalable ML infrastructure with Rust
-
----
-
 ## 🤝 Let's Connect
 
 I'm always interested in collaborating on:
